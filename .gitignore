@@ -1,0 +1,59 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node and React
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Private data and models
+backend/uploads/
+backend/gradcam_outputs/
+backend/data/
+backend/models/
+**/uploads/
+**/gradcam_outputs/
+
+# Backups
+backup*/
+**/backup*/
+**/*backup*
+**/recovery-backups/
+*.bak
+*.before-*
+
+# IDE and cache
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+
+# Old project copies and temporary files
+frontend_before_rebuild/
+App-admin-context.txt
+*before*
+*backup*
+**/recovery-backups/
+
+
+# Duplicate frontend backend folder
+frontend/backend/
